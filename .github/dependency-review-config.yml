@@ -21,3 +21,9 @@ allow-licenses:
   - MPL-2.0
   - LicenseRef-scancode-protobuf
   - MIT-0
+
+# Transitive dependency of fastmcp -> cyclopts -> rich-rst.
+# Docutils core is public domain/BSD-2-Clause, with optional GPL-licensed files
+# that trigger SPDX license-policy failures on security upgrades.
+allow-dependencies-licenses:
+  - pkg:pypi/docutils
